@@ -475,6 +475,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/Sydronee/Leetcode/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Sydronee/Leetcode/tree/master/0046-permutations) |
 | [0401-binary-watch](https://github.com/Sydronee/Leetcode/tree/master/0401-binary-watch) |
+| [1007-numbers-with-same-consecutive-differences](https://github.com/Sydronee/Leetcode/tree/master/1007-numbers-with-same-consecutive-differences) |
 | [2107-find-unique-binary-string](https://github.com/Sydronee/Leetcode/tree/master/2107-find-unique-binary-string) |
 ## Breadth-First Search
 |  |
@@ -486,6 +487,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/Sydronee/Leetcode/tree/master/0322-coin-change) |
 | [0547-number-of-provinces](https://github.com/Sydronee/Leetcode/tree/master/0547-number-of-provinces) |
 | [0896-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Sydronee/Leetcode/tree/master/0896-smallest-subtree-with-all-the-deepest-nodes) |
+| [1007-numbers-with-same-consecutive-differences](https://github.com/Sydronee/Leetcode/tree/master/1007-numbers-with-same-consecutive-differences) |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/Sydronee/Leetcode/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
 | [3983-minimum-operations-to-equalize-binary-string](https://github.com/Sydronee/Leetcode/tree/master/3983-minimum-operations-to-equalize-binary-string) |
 ## Database
