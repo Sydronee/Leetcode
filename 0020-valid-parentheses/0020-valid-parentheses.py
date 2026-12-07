@@ -1,14 +1,12 @@
 class Solution:
     def isValid(self, s: str) -> bool:
-        map = {")": "(", "}": "{", "]": "["}
-        stack = []
+        match={'(':')','[':']', '{':'}'}
+        stack=[]
 
-        for char in s:
-            if char in map:
-                top = stack.pop() if stack else '#'
-                if map[char] != top:
-                    return False
+        for i in s:
+            if i in match:
+                stack.append(i)
             else:
-                stack.append(char)
-
-        return True if not stack else False
+                if not stack or  match[stack.pop()]!=i:
+                    return False
+        return len(stack)==0
