@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/Sydronee/Leetcode/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/Sydronee/Leetcode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/Sydronee/Leetcode/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/Sydronee/Leetcode/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/Sydronee/Leetcode/tree/master/0066-plus-one) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Sydronee/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/Sydronee/Leetcode/tree/master/0088-merge-sorted-array) |
@@ -279,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Sydronee/Leetcode/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/Sydronee/Leetcode/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/Sydronee/Leetcode/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/Sydronee/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/Sydronee/Leetcode/tree/master/0217-contains-duplicate) |
 | [0274-h-index](https://github.com/Sydronee/Leetcode/tree/master/0274-h-index) |
@@ -607,4 +609,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Sydronee/Leetcode/tree/master/0020-valid-parentheses) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/Sydronee/Leetcode/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
