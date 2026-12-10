@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/Sydronee/Leetcode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/Sydronee/Leetcode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Sydronee/Leetcode/tree/master/0067-add-binary) |
+| [0070-climbing-stairs](https://github.com/Sydronee/Leetcode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Sydronee/Leetcode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/Sydronee/Leetcode/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/Sydronee/Leetcode/tree/master/0263-ugly-number) |
@@ -464,6 +465,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/Sydronee/Leetcode/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Sydronee/Leetcode/tree/master/0042-trapping-rain-water) |
+| [0070-climbing-stairs](https://github.com/Sydronee/Leetcode/tree/master/0070-climbing-stairs) |
 | [0115-distinct-subsequences](https://github.com/Sydronee/Leetcode/tree/master/0115-distinct-subsequences) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Sydronee/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/Sydronee/Leetcode/tree/master/0139-word-break) |
@@ -584,6 +586,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Sydronee/Leetcode/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/Sydronee/Leetcode/tree/master/0139-word-break) |
 ## Binary Search Tree
 |  |
