@@ -1,22 +1,21 @@
 class Solution:
     def canFinish(self, numCourses: int, prerequisites: List[List[int]]) -> bool:
-        adj = [[] for _ in range(numCourses)]
-        indeg = [0] * numCourses
+        adjacencyList=[[] for _ in range(numCourses)]
+        indegree = [0]*numCourses
         for u, v in prerequisites:
-            adj[u].append(v)
-            indeg[v] += 1
+            adjacencyList[u].append(v)
+            indegree[v]+=1
+
+        queue=deque([i for i in range(numCourses) if indegree[i] == 0])
+        visited=[]
+
+        while queue:
+            current=queue.popleft()
+            visited.append(current)
+
+            for i in adjacencyList[current]:
+                indegree[i]-=1
+                if indegree[i]==0:
+                    queue.append(i)
         
-        q = deque([i for i in range(numCourses) if indeg[i] == 0])
-        res = []
-        
-        while q:
-            cur=q.popleft()
-            res.append(cur)
-            
-            for i, j in prerequisites:
-                if i==cur:
-                    indeg[j]-=1
-                    if indeg[j]==0:
-                        q.append(j)
-        
-        return True if len(res)==numCourses else False
+        return len(visited) == numCourses
